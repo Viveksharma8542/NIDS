@@ -1,0 +1,166 @@
+[
+  {
+    "feature": "src_bytes",
+    "importance": 0.1910311523446063
+  },
+  {
+    "feature": "dst_bytes",
+    "importance": 0.11342706254158151
+  },
+  {
+    "feature": "flag",
+    "importance": 0.06546427840493263
+  },
+  {
+    "feature": "same_srv_rate",
+    "importance": 0.0637270921150466
+  },
+  {
+    "feature": "dst_host_srv_count",
+    "importance": 0.06337091845416228
+  },
+  {
+    "feature": "logged_in",
+    "importance": 0.05792727466790392
+  },
+  {
+    "feature": "dst_host_same_srv_rate",
+    "importance": 0.056795661330751694
+  },
+  {
+    "feature": "diff_srv_rate",
+    "importance": 0.03419240360760009
+  },
+  {
+    "feature": "service",
+    "importance": 0.03363449965105726
+  },
+  {
+    "feature": "dst_host_rerror_rate",
+    "importance": 0.029321238754086446
+  },
+  {
+    "feature": "dst_host_same_src_port_rate",
+    "importance": 0.026212750112448363
+  },
+  {
+    "feature": "count",
+    "importance": 0.026132807259509176
+  },
+  {
+    "feature": "protocol_type",
+    "importance": 0.025980510145142067
+  },
+  {
+    "feature": "dst_host_diff_srv_rate",
+    "importance": 0.024712229960364755
+  },
+  {
+    "feature": "dst_host_serror_rate",
+    "importance": 0.024264267606926522
+  },
+  {
+    "feature": "dst_host_srv_diff_host_rate",
+    "importance": 0.023510223066575735
+  },
+  {
+    "feature": "srv_serror_rate",
+    "importance": 0.021393152946857244
+  },
+  {
+    "feature": "serror_rate",
+    "importance": 0.019946545089292674
+  },
+  {
+    "feature": "srv_count",
+    "importance": 0.015613280229966883
+  },
+  {
+    "feature": "dst_host_count",
+    "importance": 0.013190398859785808
+  },
+  {
+    "feature": "dst_host_srv_rerror_rate",
+    "importance": 0.012312383536997375
+  },
+  {
+    "feature": "duration",
+    "importance": 0.011291816560901748
+  },
+  {
+    "feature": "hot",
+    "importance": 0.009631186805629166
+  },
+  {
+    "feature": "dst_host_srv_serror_rate",
+    "importance": 0.007648377453856367
+  },
+  {
+    "feature": "srv_rerror_rate",
+    "importance": 0.007559465110695257
+  },
+  {
+    "feature": "num_compromised",
+    "importance": 0.005724448510315662
+  },
+  {
+    "feature": "rerror_rate",
+    "importance": 0.004126217623755105
+  },
+  {
+    "feature": "is_guest_login",
+    "importance": 0.0031052495774895332
+  },
+  {
+    "feature": "num_failed_logins",
+    "importance": 0.0028769063760940654
+  },
+  {
+    "feature": "srv_diff_host_rate",
+    "importance": 0.002740232532773866
+  },
+  {
+    "feature": "wrong_fragment",
+    "importance": 0.002290614815239027
+  },
+  {
+    "feature": "num_root",
+    "importance": 0.00031121027816546817
+  },
+  {
+    "feature": "num_file_creations",
+    "importance": 0.00015891604921010772
+  },
+  {
+    "feature": "num_shells",
+    "importance": 0.00010663170507402593
+  },
+  {
+    "feature": "root_shell",
+    "importance": 0.00010315588791093558
+  },
+  {
+    "feature": "is_host_login",
+    "importance": 5.7441816398660854e-05
+  },
+  {
+    "feature": "num_access_files",
+    "importance": 5.687406912414619e-05
+  },
+  {
+    "feature": "land",
+    "importance": 2.0026952561256233e-05
+  },
+  {
+    "feature": "su_attempted",
+    "importance": 1.7117533187265415e-05
+  },
+  {
+    "feature": "urgent",
+    "importance": 1.3979656023011079e-05
+  },
+  {
+    "feature": "num_outbound_cmds",
+    "importance": 0.0
+  }
+]
